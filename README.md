@@ -43,3 +43,17 @@ Default and custom monitor icons are saved in
 `C:\Users\[USERNAME]\AppData\Local\BaconsMonitorTools\MonitorIcons`
 
 You can choose a different folder in **App settings**. The portable EXE runs without installation, but it does not save settings beside the EXE by default.
+
+## Screenshots
+
+### Main tray popup
+![Bacons Monitor Tools main popup with brightness and contrast controls](Application%20home.png)
+
+### Shared profile editor
+![Editing brightness and contrast for multiple monitors in a shared profile](Edit%20shared%20profile.png)
+
+### Monitor settings
+![Monitor settings and calibration options](Monitor%20settings.png)
+
+### System tray icon
+![Bacons Monitor Tools icon in the Windows system tray](Tray%20Icon.png)
